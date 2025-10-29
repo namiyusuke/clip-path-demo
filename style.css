@@ -1,0 +1,49 @@
+html {
+  font-family: Arial, sans-serif;
+  background-color: #d3d3d3ff;
+  margin: 0;
+  padding: 0;
+}
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.slide-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 50px;
+  row-gap: 200px;
+  padding: 20px;
+}
+.js-slide-in-image {
+  overflow: hidden;
+}
+.js-slide-in-image img {
+  opacity: 0;
+}
+.js-slide-in-image:nth-child(1) img {
+  clip-path: url(#slideClipPath0);
+}
+.js-slide-in-image:nth-child(2) img {
+  clip-path: url(#slideClipPath1);
+}
+.js-slide-in-image:nth-child(3) img {
+  clip-path: url(#slideClipPath2);
+}
+.js-slide-in-image:nth-child(4) img {
+  clip-path: url(#slideClipPath3);
+}
+.js-slide-in-image:nth-child(5) img {
+  clip-path: url(#slideClipPath4);
+}
+.js-slide-in-image:nth-child(6) img {
+  clip-path: url(#slideClipPath5);
+}
+.scroll-text {
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  padding-top: 100px;
+  padding-bottom: 40px;
+}
